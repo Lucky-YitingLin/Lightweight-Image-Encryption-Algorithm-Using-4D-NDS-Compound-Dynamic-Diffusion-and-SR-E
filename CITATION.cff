@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this reproduction, please cite the original paper and identify the reconstruction version used."
+title: "4D-NDTD: Reproduction of Lightweight Image Encryption Using 4D-NDS"
+type: software
+version: 0.1.0
+license: Apache-2.0
+authors:
+  - name: "Paper-derived reconstruction contributors"
+preferred-citation:
+  type: article
+  title: "Lightweight Image Encryption Algorithm Using 4D-NDS: Compound Dynamic Diffusion and Single-Round Efficiency"
+  authors:
+    - family-names: Liao
+      given-names: Yunlong
+    - family-names: Lin
+      given-names: Yiting
+    - family-names: Li
+      given-names: Qiutong
+    - family-names: Xing
+      given-names: Zheng
+    - family-names: Yuan
+      given-names: Xiaochen
+  journal: "IEEE Access"
+  volume: 13
+  year: 2025
+  doi: "10.1109/ACCESS.2025.3560686"

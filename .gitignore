@@ -1,0 +1,32 @@
+# MATLAB generated files
+*.asv
+*.autosave
+*.m~
+slprj/
+codegen/
+*.mex*
+*.mat
+
+# Reproduction outputs (keep directory metadata only)
+results/**
+!results/.gitkeep
+!results/README.md
+
+# User-provided input data (keep documentation/placeholders only)
+data/input/**
+!data/input/.gitkeep
+
+# OS/editor/cache files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+__pycache__/
+*.py[cod]
+
+# Local logs / temporary files
+*.log
+*.tmp
+*.bak
